@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@theme {
+  /* Fond et surfaces */
+  --color-canvas: #121214;
+  --color-surface: #1b1b1f;
+  --color-line: #2a2a30;
+
+  /* Texte */
+  --color-ink: #f2f1ed;
+  --color-ink-muted: #9c9a94;
+
+  /* Accent "valeur" (cote, VIP) — inspiré des tableaux d'affichage sportifs */
+  --color-gold: #d9a441;
+
+  /* États de résultat (sémantiques, pas décoratifs) */
+  --color-win: #4ade80;
+  --color-loss: #f87171;
+
+  /* Un identifiant visuel par sport, pour reconnaître d'un coup d'œil */
+  --color-football: #4f8ef7;
+  --color-basketball: #f2994a;
+  --color-hockey: #5dd6c0;
+
+  /* Typographie : la variable est injectée par next/font dans app/layout.tsx */
+  --font-sans: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--color-base);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
